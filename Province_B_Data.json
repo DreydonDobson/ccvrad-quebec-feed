@@ -1,0 +1,121 @@
+{
+  "province": "Quebec",
+  "regionCode": "QC",
+  "exportDate": "2025-11-20",
+  "recordCount": 5,
+  "vehicles": [
+    {
+      "vin": "2T3P1RFV8RC419073",
+      "status": "Stolen",
+      "technical": {
+        "make": "Toyota",
+        "model": "RAV4",
+        "year": 2024,
+        "color": "Red"
+      },
+      "registration": {
+        "plateNumber": "G45 KLM",
+        "registrationDate": "2024-01-18"
+      },
+      "owner": {
+        "ownerId": 4,
+        "fullName": "Émilie Tremblay",
+        "address": "1450 Rue Saint-Denis, Montréal, QC H2X 3J8",
+        "phoneNumber": "514-555-0163"
+      },
+      "theftReports": [
+        {
+          "reportId": 4,
+          "dateReported": "2025-10-27",
+          "reportingAgency": "Service de police de la Ville de Montréal",
+          "status": "Open",
+          "recoveryDate": null
+        }
+      ]
+    },
+    {
+      "vin": "1C4RJXF63NC157790",
+      "status": "Active",
+      "technical": {
+        "make": "Jeep",
+        "model": "Grand Cherokee",
+        "year": 2022,
+        "color": "Black"
+      },
+      "registration": {
+        "plateNumber": "F82 RTB",
+        "registrationDate": "2022-06-27"
+      },
+      "owner": {
+        "ownerId": 5,
+        "fullName": "Jean-François Gagnon",
+        "address": "322 Grande Allée E, Québec, QC G1R 2H8",
+        "phoneNumber": "418-555-0135"
+      },
+      "theftReports": []
+    },
+    {
+      "vin": "3VW5T7AU6PM008214",
+      "status": "Active",
+      "technical": {
+        "make": "Volkswagen",
+        "model": "Jetta",
+        "year": 2023,
+        "color": "White"
+      },
+      "registration": {
+        "plateNumber": "H17 WPC",
+        "registrationDate": "2023-08-14"
+      },
+      "owner": {
+        "ownerId": 6,
+        "fullName": "Sophie Bouchard",
+        "address": "77 Boul. Saint-Martin O, Laval, QC H7M 1Y8",
+        "phoneNumber": "450-555-0128"
+      },
+      "theftReports": []
+    },
+    {
+      "vin": "5J6RW2H58PL001937",
+      "status": "Exported",
+      "technical": {
+        "make": "Honda",
+        "model": "CR-V",
+        "year": 2023,
+        "color": "Grey"
+      },
+      "registration": {
+        "plateNumber": "J09 NZD",
+        "registrationDate": "2023-03-30"
+      },
+      "owner": {
+        "ownerId": 5,
+        "fullName": "Jean-François Gagnon",
+        "address": "322 Grande Allée E, Québec, QC G1R 2H8",
+        "phoneNumber": "418-555-0135"
+      },
+      "theftReports": []
+    },
+    {
+      "vin": "2T3W1RFV3PW205568",
+      "status": "Active",
+      "technical": {
+        "make": "Toyota",
+        "model": "RAV4",
+        "year": 2023,
+        "color": "Blue"
+      },
+      "registration": {
+        "plateNumber": "K33 DMX",
+        "registrationDate": "2023-10-05"
+      },
+      "owner": {
+        "ownerId": 6,
+        "fullName": "Sophie Bouchard",
+        "address": "77 Boul. Saint-Martin O, Laval, QC H7M 1Y8",
+        "phoneNumber": "450-555-0128"
+      },
+      "theftReports": []
+    }
+  ]
+}
